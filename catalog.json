@@ -1,5 +1,5 @@
 {
- "version": 1794470524,
+ "version": 1797172503,
  "categories": [
   {
    "id": "animals",
@@ -1651,6 +1651,144 @@
    "bytes": 957,
    "w": 42,
    "h": 42
+  },
+  {
+   "id": "xm_stocking",
+   "title": "Tất Giáng sinh",
+   "title_en": "Christmas Stocking",
+   "titles": {
+    "de": "Weihnachtsstrumpf",
+    "es": "Calcetín navideño",
+    "fr": "Chaussette de Noël",
+    "id": "Kaus kaki Natal",
+    "ja": "クリスマスソックス",
+    "ko": "크리스마스 양말",
+    "pt_BR": "Meia de Natal",
+    "ru": "Рождественский носок",
+    "th": "ถุงเท้าคริสต์มาส",
+    "zh_CN": "圣诞袜"
+   },
+   "category": "festival",
+   "file": "levels/xm_stocking.png",
+   "sha256": "d9e8deb7de6f8cadf7bd512c306fef69b07cf8f078387c43ce768632c92351ea",
+   "bytes": 1608,
+   "w": 81,
+   "h": 81
+  },
+  {
+   "id": "xm_wreath",
+   "title": "Vòng nguyệt quế",
+   "title_en": "Christmas Wreath",
+   "titles": {
+    "de": "Weihnachtskranz",
+    "es": "Corona de Navidad",
+    "fr": "Couronne de Noël",
+    "id": "Karangan Natal",
+    "ja": "クリスマスリース",
+    "ko": "크리스마스 리스",
+    "pt_BR": "Guirlanda de Natal",
+    "ru": "Рождественский венок",
+    "th": "พวงมาลัยคริสต์มาส",
+    "zh_CN": "圣诞花环"
+   },
+   "category": "festival",
+   "file": "levels/xm_wreath.png",
+   "sha256": "7955bc7762023ea3ba1b158358bc32694b28039302f30fecbe7b756e5896300a",
+   "bytes": 2942,
+   "w": 75,
+   "h": 75
+  },
+  {
+   "id": "xm_candycane",
+   "title": "Kẹo gậy",
+   "title_en": "Candy Cane",
+   "titles": {
+    "de": "Zuckerstangen",
+    "es": "Bastones de caramelo",
+    "fr": "Sucres d'orge",
+    "id": "Permen tongkat",
+    "ja": "キャンディケーン",
+    "ko": "지팡이 사탕",
+    "pt_BR": "Bengalas doces",
+    "ru": "Леденцовые трости",
+    "th": "ลูกกวาดไม้เท้า",
+    "zh_CN": "拐杖糖"
+   },
+   "category": "festival",
+   "file": "levels/xm_candycane.png",
+   "sha256": "4fd2260abe330ecc59f7b257c9ad55ec314dde52d621b8465cd7342557fc4466",
+   "bytes": 919,
+   "w": 54,
+   "h": 54
+  },
+  {
+   "id": "xm_sleigh",
+   "title": "Xe tuần lộc",
+   "title_en": "Santa's Sleigh",
+   "titles": {
+    "de": "Weihnachtsschlitten",
+    "es": "Trineo de Papá Noel",
+    "fr": "Traîneau du Père Noël",
+    "id": "Kereta luncur Sinterklas",
+    "ja": "サンタのそり",
+    "ko": "산타 썰매",
+    "pt_BR": "Trenó do Papai Noel",
+    "ru": "Сани Санты",
+    "th": "เลื่อนซานตา",
+    "zh_CN": "圣诞雪橇"
+   },
+   "category": "festival",
+   "file": "levels/xm_sleigh.png",
+   "sha256": "18938ceddbb58ffb0acdb1ff78066005e1916e636e035c12bd0e17a9ddc727f1",
+   "bytes": 1362,
+   "w": 63,
+   "h": 63
+  },
+  {
+   "id": "xm_elf",
+   "title": "Chú lùn Noel",
+   "title_en": "Christmas Elf",
+   "titles": {
+    "de": "Weihnachtswichtel",
+    "es": "Duende navideño",
+    "fr": "Lutin de Noël",
+    "id": "Peri Natal",
+    "ja": "クリスマスエルフ",
+    "ko": "크리스마스 엘프",
+    "pt_BR": "Duende de Natal",
+    "ru": "Рождественский эльф",
+    "th": "เอลฟ์คริสต์มาส",
+    "zh_CN": "圣诞小精灵"
+   },
+   "category": "festival",
+   "file": "levels/xm_elf.png",
+   "sha256": "c6b6683a2d55f9300f6da66d219ac03b2d2a1aeb28ad33224ed4e8258d189624",
+   "bytes": 1610,
+   "w": 80,
+   "h": 80
+  },
+  {
+   "id": "xm_cocoa",
+   "title": "Cacao nóng",
+   "title_en": "Hot Cocoa",
+   "titles": {
+    "de": "Heiße Schokolade",
+    "es": "Chocolate caliente",
+    "fr": "Chocolat chaud",
+    "id": "Cokelat panas",
+    "ja": "ホットココア",
+    "ko": "핫초코",
+    "pt_BR": "Chocolate quente",
+    "ru": "Горячий шоколад",
+    "th": "โกโก้ร้อน",
+    "zh_CN": "热可可"
+   },
+   "category": "festival",
+   "file": "levels/xm_cocoa.png",
+   "sha256": "d85818062776180cbe78e961899eda7caa56721d91562e3b0c9a7752f44e0443",
+   "bytes": 1031,
+   "w": 47,
+   "h": 47
   }
  ],
  "books": [
@@ -2108,6 +2246,39 @@
     "ru": "Рождество",
     "th": "คริสต์มาส",
     "zh_CN": "圣诞节"
+   }
+  },
+  {
+   "id": "ev_christmas2",
+   "title": "Đêm Giáng sinh",
+   "title_en": "Christmas Night",
+   "levels": [
+    "xm_stocking",
+    "xm_wreath",
+    "xm_candycane",
+    "xm_sleigh",
+    "xm_elf",
+    "xm_cocoa"
+   ],
+   "reward": [
+    3,
+    3
+   ],
+   "season": [
+    "12-01",
+    "12-31"
+   ],
+   "titles": {
+    "de": "Heiligabend",
+    "es": "Noche de Navidad",
+    "fr": "Nuit de Noël",
+    "id": "Malam Natal",
+    "ja": "クリスマスの夜",
+    "ko": "크리스마스의 밤",
+    "pt_BR": "Noite de Natal",
+    "ru": "Рождественская ночь",
+    "th": "ค่ำคืนคริสต์มาส",
+    "zh_CN": "圣诞之夜"
    }
   }
  ]
