@@ -1,5 +1,5 @@
 {
- "version": 1797172503,
+ "version": 1797177789,
  "categories": [
   {
    "id": "animals",
@@ -88,6 +88,98 @@
   }
  ],
  "levels": [
+  {
+   "id": "sunflower",
+   "title": "Hoa hướng dương",
+   "title_en": "Sunflower",
+   "titles": {
+    "de": "Sonnenblume",
+    "es": "Girasol",
+    "fr": "Tournesol",
+    "id": "Bunga matahari",
+    "ja": "ひまわり",
+    "ko": "해바라기",
+    "pt_BR": "Girassol",
+    "ru": "Подсолнух",
+    "th": "ดอกทานตะวัน",
+    "zh_CN": "向日葵"
+   },
+   "category": "nature",
+   "file": "levels/sunflower.png",
+   "sha256": "8d7ee7a18a8232784a497dc5de3220df5b9d7f28f0b56ab755c6ed0d71361840",
+   "bytes": 1016,
+   "w": 59,
+   "h": 59
+  },
+  {
+   "id": "cupcake",
+   "title": "Cupcake dâu",
+   "title_en": "Strawberry Cupcake",
+   "titles": {
+    "de": "Erdbeer-Cupcake",
+    "es": "Cupcake de fresa",
+    "fr": "Cupcake à la fraise",
+    "id": "Cupcake stroberi",
+    "ja": "いちごカップケーキ",
+    "ko": "딸기 컵케이크",
+    "pt_BR": "Cupcake de morango",
+    "ru": "Клубничный капкейк",
+    "th": "คัพเค้กสตรอว์เบอร์รี",
+    "zh_CN": "草莓纸杯蛋糕"
+   },
+   "category": "food",
+   "file": "levels/cupcake.png",
+   "sha256": "ac195a1572f17f3e5ce9454e4bb67e34f7f1199810bb70b20bb38e92be629122",
+   "bytes": 1473,
+   "w": 54,
+   "h": 54
+  },
+  {
+   "id": "rocket",
+   "title": "Tên lửa",
+   "title_en": "Rocket",
+   "titles": {
+    "de": "Rakete",
+    "es": "Cohete",
+    "fr": "Fusée",
+    "id": "Roket",
+    "ja": "ロケット",
+    "ko": "로켓",
+    "pt_BR": "Foguete",
+    "ru": "Ракета",
+    "th": "จรวด",
+    "zh_CN": "火箭"
+   },
+   "category": "objects",
+   "file": "levels/rocket.png",
+   "sha256": "da28721d16d6ed4849f8626cbf754c2bc25d10a8a63346a8ea47f888a8e1a64f",
+   "bytes": 1121,
+   "w": 61,
+   "h": 61
+  },
+  {
+   "id": "fox",
+   "title": "Cáo nhỏ",
+   "title_en": "Little Fox",
+   "titles": {
+    "de": "Kleiner Fuchs",
+    "es": "Zorrito",
+    "fr": "Petit renard",
+    "id": "Rubah kecil",
+    "ja": "こぎつね",
+    "ko": "아기 여우",
+    "pt_BR": "Raposinha",
+    "ru": "Лисёнок",
+    "th": "จิ้งจอกน้อย",
+    "zh_CN": "小狐狸"
+   },
+   "category": "animals",
+   "file": "levels/fox.png",
+   "sha256": "b08d500d5b79a979eca2808c23c3cd05b96965971dbdb4a97aea0e8e27d6372f",
+   "bytes": 1552,
+   "w": 61,
+   "h": 61
+  },
   {
    "id": "panda",
    "title": "Gấu trúc",
