@@ -1,5 +1,5 @@
 {
- "version": 1797177789,
+ "version": 1797184473,
  "categories": [
   {
    "id": "animals",
@@ -1881,6 +1881,282 @@
    "bytes": 1031,
    "w": 47,
    "h": 47
+  },
+  {
+   "id": "crab",
+   "title": "Cua biển",
+   "title_en": "Crab",
+   "titles": {
+    "de": "Krabbe",
+    "es": "Cangrejo",
+    "fr": "Crabe",
+    "id": "Kepiting",
+    "ja": "カニ",
+    "ko": "게",
+    "pt_BR": "Caranguejo",
+    "ru": "Краб",
+    "th": "ปู",
+    "zh_CN": "螃蟹"
+   },
+   "category": "animals",
+   "file": "levels/crab.png",
+   "sha256": "e2693bd97d65f46f62e2f481b4fb7b3efe6a64b7b28770b64b6c103a6b6820da",
+   "bytes": 1746,
+   "w": 63,
+   "h": 63
+  },
+  {
+   "id": "seahorse",
+   "title": "Cá ngựa",
+   "title_en": "Seahorse",
+   "titles": {
+    "de": "Seepferdchen",
+    "es": "Caballito de mar",
+    "fr": "Hippocampe",
+    "id": "Kuda laut",
+    "ja": "タツノオトシゴ",
+    "ko": "해마",
+    "pt_BR": "Cavalo-marinho",
+    "ru": "Морской конёк",
+    "th": "ม้าน้ำ",
+    "zh_CN": "海马"
+   },
+   "category": "animals",
+   "file": "levels/seahorse.png",
+   "sha256": "fdc8d15371fa6d45ea20aaa0b7a1a6522302000dbce4fa51c4710bc89e2b1909",
+   "bytes": 1386,
+   "w": 68,
+   "h": 68
+  },
+  {
+   "id": "jellyfish",
+   "title": "Sứa biển",
+   "title_en": "Jellyfish",
+   "titles": {
+    "de": "Qualle",
+    "es": "Medusa",
+    "fr": "Méduse",
+    "id": "Ubur-ubur",
+    "ja": "クラゲ",
+    "ko": "해파리",
+    "pt_BR": "Água-viva",
+    "ru": "Медуза",
+    "th": "แมงกะพรุน",
+    "zh_CN": "水母"
+   },
+   "category": "animals",
+   "file": "levels/jellyfish.png",
+   "sha256": "9454e62e48f5d016b9349f5d9e38e1ca51582916d6950b3e9af5fd6516b1e66c",
+   "bytes": 2695,
+   "w": 77,
+   "h": 77
+  },
+  {
+   "id": "seashell",
+   "title": "Vỏ sò",
+   "title_en": "Seashell",
+   "titles": {
+    "de": "Muschel",
+    "es": "Concha marina",
+    "fr": "Coquillage",
+    "id": "Kerang",
+    "ja": "貝がら",
+    "ko": "조개껍데기",
+    "pt_BR": "Concha",
+    "ru": "Ракушка",
+    "th": "เปลือกหอย",
+    "zh_CN": "贝壳"
+   },
+   "category": "nature",
+   "file": "levels/seashell.png",
+   "sha256": "b44ca392eb125978ba4889564076a810898e4a138776c79243aff274a9913e28",
+   "bytes": 733,
+   "w": 38,
+   "h": 38
+  },
+  {
+   "id": "croissant",
+   "title": "Bánh sừng bò",
+   "title_en": "Croissant",
+   "titles": {
+    "de": "Croissant",
+    "es": "Croissant",
+    "fr": "Croissant",
+    "id": "Croissant",
+    "ja": "クロワッサン",
+    "ko": "크루아상",
+    "pt_BR": "Croissant",
+    "ru": "Круассан",
+    "th": "ครัวซองต์",
+    "zh_CN": "牛角包"
+   },
+   "category": "food",
+   "file": "levels/croissant.png",
+   "sha256": "d6b27857763b95d56cf6a8aa43110d2f7b49b9e2fdafed16ddfdd44eeab324e8",
+   "bytes": 1424,
+   "w": 55,
+   "h": 55
+  },
+  {
+   "id": "pancake",
+   "title": "Bánh kếp",
+   "title_en": "Pancakes",
+   "titles": {
+    "de": "Pfannkuchen",
+    "es": "Panqueques",
+    "fr": "Pancakes",
+    "id": "Panekuk",
+    "ja": "パンケーキ",
+    "ko": "팬케이크",
+    "pt_BR": "Panquecas",
+    "ru": "Панкейки",
+    "th": "แพนเค้ก",
+    "zh_CN": "松饼"
+   },
+   "category": "food",
+   "file": "levels/pancake.png",
+   "sha256": "45b1e84fae6dff440b7f78b2e56aceb9071f5e9c9bb05c2c8077bc3e1458ae4a",
+   "bytes": 1053,
+   "w": 38,
+   "h": 38
+  },
+  {
+   "id": "fried_egg",
+   "title": "Trứng ốp la",
+   "title_en": "Fried Egg",
+   "titles": {
+    "de": "Spiegelei",
+    "es": "Huevo frito",
+    "fr": "Œuf au plat",
+    "id": "Telur mata sapi",
+    "ja": "目玉焼き",
+    "ko": "계란프라이",
+    "pt_BR": "Ovo frito",
+    "ru": "Яичница",
+    "th": "ไข่ดาว",
+    "zh_CN": "煎蛋"
+   },
+   "category": "food",
+   "file": "levels/fried_egg.png",
+   "sha256": "902f75eb57e65527fac2c347363e5b06c374b4d972b338cefb00e9475bdbc716",
+   "bytes": 788,
+   "w": 40,
+   "h": 40
+  },
+  {
+   "id": "iced_coffee",
+   "title": "Cà phê sữa đá",
+   "title_en": "Iced Milk Coffee",
+   "titles": {
+    "de": "Eiskaffee",
+    "es": "Café helado con leche",
+    "fr": "Café glacé au lait",
+    "id": "Kopi susu es",
+    "ja": "アイスミルクコーヒー",
+    "ko": "아이스 밀크커피",
+    "pt_BR": "Café gelado com leite",
+    "ru": "Кофе со льдом",
+    "th": "กาแฟเย็น",
+    "zh_CN": "冰牛奶咖啡"
+   },
+   "category": "food",
+   "file": "levels/iced_coffee.png",
+   "sha256": "e930a9cc10e4c904fc3347a7eb1bc80462d1eb9870d63570b0d254c89145a87b",
+   "bytes": 1538,
+   "w": 73,
+   "h": 73
+  },
+  {
+   "id": "book",
+   "title": "Quyển sách",
+   "title_en": "Book",
+   "titles": {
+    "de": "Buch",
+    "es": "Libro",
+    "fr": "Livre",
+    "id": "Buku",
+    "ja": "本",
+    "ko": "책",
+    "pt_BR": "Livro",
+    "ru": "Книга",
+    "th": "หนังสือ",
+    "zh_CN": "书本"
+   },
+   "category": "objects",
+   "file": "levels/book.png",
+   "sha256": "878b680e0a642ab23160f076f5f79cf7d2634f241da0bab0d8bd4d18c0c8f7b3",
+   "bytes": 1081,
+   "w": 58,
+   "h": 58
+  },
+  {
+   "id": "pencil",
+   "title": "Bút chì",
+   "title_en": "Pencil",
+   "titles": {
+    "de": "Bleistift",
+    "es": "Lápiz",
+    "fr": "Crayon",
+    "id": "Pensil",
+    "ja": "えんぴつ",
+    "ko": "연필",
+    "pt_BR": "Lápis",
+    "ru": "Карандаш",
+    "th": "ดินสอ",
+    "zh_CN": "铅笔"
+   },
+   "category": "objects",
+   "file": "levels/pencil.png",
+   "sha256": "aae7e4edc3dbb47b5be2f5a38f284b1a253c36e220edba484da7789842c93f0f",
+   "bytes": 563,
+   "w": 45,
+   "h": 45
+  },
+  {
+   "id": "desk_lamp",
+   "title": "Đèn bàn",
+   "title_en": "Desk Lamp",
+   "titles": {
+    "de": "Schreibtischlampe",
+    "es": "Lámpara de escritorio",
+    "fr": "Lampe de bureau",
+    "id": "Lampu meja",
+    "ja": "デスクライト",
+    "ko": "책상 스탠드",
+    "pt_BR": "Luminária de mesa",
+    "ru": "Настольная лампа",
+    "th": "โคมไฟตั้งโต๊ะ",
+    "zh_CN": "台灯"
+   },
+   "category": "objects",
+   "file": "levels/desk_lamp.png",
+   "sha256": "4d2338b6e615ea5a0c405b07b3a24236789817255805f159019156770d0c5e27",
+   "bytes": 1090,
+   "w": 67,
+   "h": 67
+  },
+  {
+   "id": "alarm_clock",
+   "title": "Đồng hồ báo thức",
+   "title_en": "Alarm Clock",
+   "titles": {
+    "de": "Wecker",
+    "es": "Despertador",
+    "fr": "Réveil",
+    "id": "Jam weker",
+    "ja": "目覚まし時計",
+    "ko": "자명종",
+    "pt_BR": "Despertador",
+    "ru": "Будильник",
+    "th": "นาฬิกาปลุก",
+    "zh_CN": "闹钟"
+   },
+   "category": "objects",
+   "file": "levels/alarm_clock.png",
+   "sha256": "3d24ae6f48c786f642a3e5bc1bff7cc7fd47c4da5e5eb07585c32c58aeaef8dd",
+   "bytes": 1227,
+   "w": 70,
+   "h": 70
   }
  ],
  "books": [
@@ -2371,6 +2647,87 @@
     "ru": "Рождественская ночь",
     "th": "ค่ำคืนคริสต์มาส",
     "zh_CN": "圣诞之夜"
+   }
+  },
+  {
+   "id": "ocean",
+   "title": "Dưới biển xanh",
+   "title_en": "Under the Sea",
+   "levels": [
+    "crab",
+    "seahorse",
+    "jellyfish",
+    "seashell"
+   ],
+   "reward": [
+    2,
+    2
+   ],
+   "titles": {
+    "de": "Unter dem Meer",
+    "es": "Bajo el mar",
+    "fr": "Sous la mer",
+    "id": "Di bawah laut",
+    "ja": "海のなかま",
+    "ko": "바닷속 세상",
+    "pt_BR": "Fundo do mar",
+    "ru": "Подводный мир",
+    "th": "ใต้ท้องทะเล",
+    "zh_CN": "海底世界"
+   }
+  },
+  {
+   "id": "breakfast",
+   "title": "Bữa sáng ngon",
+   "title_en": "Tasty Breakfast",
+   "levels": [
+    "croissant",
+    "pancake",
+    "fried_egg",
+    "iced_coffee"
+   ],
+   "reward": [
+    2,
+    2
+   ],
+   "titles": {
+    "de": "Leckeres Frühstück",
+    "es": "Rico desayuno",
+    "fr": "Bon petit-déjeuner",
+    "id": "Sarapan enak",
+    "ja": "おいしい朝ごはん",
+    "ko": "맛있는 아침",
+    "pt_BR": "Café da manhã gostoso",
+    "ru": "Вкусный завтрак",
+    "th": "อาหารเช้าแสนอร่อย",
+    "zh_CN": "美味早餐"
+   }
+  },
+  {
+   "id": "study_corner",
+   "title": "Góc học bài",
+   "title_en": "Study Corner",
+   "levels": [
+    "book",
+    "pencil",
+    "desk_lamp",
+    "alarm_clock"
+   ],
+   "reward": [
+    2,
+    2
+   ],
+   "titles": {
+    "de": "Lernecke",
+    "es": "Rincón de estudio",
+    "fr": "Coin d'étude",
+    "id": "Sudut belajar",
+    "ja": "勉強コーナー",
+    "ko": "공부방 한켠",
+    "pt_BR": "Cantinho de estudo",
+    "ru": "Уголок для учёбы",
+    "th": "มุมอ่านหนังสือ",
+    "zh_CN": "学习角"
    }
   }
  ]
